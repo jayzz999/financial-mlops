@@ -1,0 +1,10 @@
+artifact_location: file:///Users/jayanthmuthina/Desktop/financial-mlops/mlruns/474014106072686379/models/m-b76a2a1466304daf876d0c96bb19849f/artifacts
+creation_timestamp: 1760574854347
+experiment_id: '474014106072686379'
+last_updated_timestamp: 1760574856508
+model_id: m-b76a2a1466304daf876d0c96bb19849f
+model_type: null
+name: model
+source_run_id: d4c7c6be542842efbda737570098d508
+status: 2
+status_message: null
