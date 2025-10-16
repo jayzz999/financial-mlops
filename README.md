@@ -184,3 +184,11 @@ MIT
 ## 🙏 Acknowledgments
 
 Built with MLflow, TensorFlow, and Docker for reproducible ML pipelines.
+
+## Deployment
+
+**Local Development**: Full MLflow tracking with experiment logging
+**Cloud Deployment**: Simplified model that trains on-demand for demonstration
+
+The cloud version demonstrates the MLOps architecture without requiring 
+pre-trained artifacts, making it easier to deploy and demo.
